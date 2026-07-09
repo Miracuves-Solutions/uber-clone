@@ -70,7 +70,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$2,799**, transparent on the [solution page](https://miracuves.com/uber-clone/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/uber-clone/#pricing) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -108,7 +108,7 @@ TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 {MX_NAME}         MXUber
 {CATEGORY}        Ride-Hailing & Transportation Platform
 {DEMO_WEB}        mxuber.mimeld.com
-{PRICE}           $2,799
+{PRICE}           $2,899
 {SLUG}            uber-clone
 {SOLUTION_URL}    https://miracuves.com/uber-clone/
 {VERTICAL}        ride_hailing
